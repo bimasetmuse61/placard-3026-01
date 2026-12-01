@@ -10,8 +10,8 @@ import os
 ENTRY = (
     "Rice cooker, 2026: a lidded electric pot with one button, a keep-warm "
     "light, and a plastic measuring cup, which boiled rice until the water "
-    "was gone, clicked itself off, and then sat glowing on the counter "
-    "until someone remembered dinner."
+    "was gone, clicked itself off, and sat glowing on the counter "
+    "for hours until someone remembered dinner."
 )
 
 
